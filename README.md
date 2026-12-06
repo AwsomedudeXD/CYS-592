@@ -1,4 +1,4 @@
-# Secure Chat
+# Stream Encrypted Communication Tool
 
 Two users agree on a key with Diffie-Hellman, then chat through a relay server.
 Messages are encrypted with AES-128 in CTR mode (stream cipher), checked with
