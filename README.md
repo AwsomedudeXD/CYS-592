@@ -43,4 +43,4 @@ Inside the ciphertext: `rsaSignature|messageText`
 
 AI Disclaimer:
 
-AI was used for brainstorming before planning, research pertaining to the security of using a pre-generated prime number( RFC 3526, Group 14) for key generation, and troubleshooting class listen in Client.java.
+AI was used for brainstorming project scope, research pertaining to the security of using a pre-generated prime number( RFC 3526, Group 14) for key generation, and troubleshooting class listen in Client.java.
