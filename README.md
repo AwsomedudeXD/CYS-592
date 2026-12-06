@@ -39,3 +39,8 @@ KEY|dhPublic|rsaPublic|rsaSignature         client -> client (via server)
 MSG|counter|iv|ciphertext|hmac              client -> client (via server)
 ```
 Inside the ciphertext: `rsaSignature|messageText`
+
+
+AI Disclaimer:
+
+AI was used for brainstorming before planning, research pertaining to the security of using a pre-generated prime number( RFC 3526, Group 14) for key generation, and troubleshooting class listen in Client.java.
